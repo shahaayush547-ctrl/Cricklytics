@@ -1,0 +1,25 @@
+match_id,format,venue_type,pitch_type,pitch_condition,expected_weather,opponent_style,match_importance
+MCH_001,T20,Subcontinent,Dry dusty,Spin-friendly,Clear & Sunny,Spin-heavy,Semi-Final
+MCH_002,ODI,SENA (Seam/Bounce),Green top,Seam-friendly,Cool & Breezy,Pace-heavy,Knockout / Quarter-Final
+MCH_003,Test,High-Altitude/Dry,Hard true,Flat batting pitch,Hot & Dry,Spin-heavy,Bilateral Series
+MCH_004,T20,Island/Coastal,Slow worn,Slow pitch,Overcast & Humid,Batting-heavy,Semi-Final
+MCH_005,ODI,High-Altitude/Dry,Balanced turf,Balanced pitch,Overcast & Humid,Batting-heavy,Knockout / Quarter-Final
+MCH_006,Test,Island/Coastal,Dry dusty,Spin-friendly,Dew Expected (Evening),Balanced,Knockout / Quarter-Final
+MCH_007,T20,SENA (Seam/Bounce),Green top,Seam-friendly,Dew Expected (Evening),Balanced,Championship Final
+MCH_008,ODI,SENA (Seam/Bounce),Hard true,Flat batting pitch,Hot & Dry,Batting-heavy,Bilateral Series
+MCH_009,Test,Subcontinent,Slow worn,Slow pitch,Hot & Dry,Batting-heavy,Semi-Final
+MCH_010,T20,Subcontinent,Balanced turf,Balanced pitch,Cool & Breezy,Spin-heavy,Semi-Final
+MCH_011,ODI,Island/Coastal,Dry dusty,Spin-friendly,Clear & Sunny,Pace-heavy,Bilateral Series
+MCH_012,Test,SENA (Seam/Bounce),Green top,Seam-friendly,Clear & Sunny,Pace-heavy,Bilateral Series
+MCH_013,T20,High-Altitude/Dry,Hard true,Flat batting pitch,Overcast & Humid,Spin-heavy,Championship Final
+MCH_014,ODI,Subcontinent,Slow worn,Slow pitch,Cool & Breezy,Batting-heavy,Championship Final
+MCH_015,Test,High-Altitude/Dry,Balanced turf,Balanced pitch,Dew Expected (Evening),Pace-heavy,Championship Final
+MCH_016,T20,Subcontinent,Dry dusty,Spin-friendly,Overcast & Humid,Spin-heavy,Semi-Final
+MCH_017,ODI,SENA (Seam/Bounce),Green top,Seam-friendly,Overcast & Humid,Batting-heavy,Tournament Group Stage
+MCH_018,Test,Subcontinent,Hard true,Flat batting pitch,Clear & Sunny,Spin-heavy,Championship Final
+MCH_019,T20,Subcontinent,Slow worn,Slow pitch,Overcast & Humid,Spin-heavy,Championship Final
+MCH_020,ODI,SENA (Seam/Bounce),Balanced turf,Balanced pitch,Dew Expected (Evening),Spin-heavy,Knockout / Quarter-Final
+MCH_021,Test,Island/Coastal,Dry dusty,Spin-friendly,Overcast & Humid,Batting-heavy,Semi-Final
+MCH_022,T20,SENA (Seam/Bounce),Green top,Seam-friendly,Cool & Breezy,Batting-heavy,Semi-Final
+MCH_023,ODI,SENA (Seam/Bounce),Hard true,Flat batting pitch,Hot & Dry,Spin-heavy,Tournament Group Stage
+MCH_024,Test,Island/Coastal,Slow worn,Slow pitch,Clear & Sunny,Balanced,Semi-Final

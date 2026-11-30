@@ -1,0 +1,301 @@
+player_id,player_name,age,primary_role,batting_style,bowling_style,experience_years,batting_position,player_type,team_id
+PLR_0001,Micah Mahajan,34,Bowler,Right-handed,Pace,15,9,Swing bowler,TEAM_04
+PLR_0002,Elias Iyer,34,Bowler,Right-handed,Pace,9,9,Pace bowler,TEAM_02
+PLR_0003,Aditya Kamara,35,Batter,Right-handed,None,15,3,Middle-order batter,TEAM_12
+PLR_0004,Asher Gallagher,19,Bowler,Right-handed,Medium pace,2,8,Swing bowler,TEAM_12
+PLR_0005,Pranav Kobayashi,28,All-rounder,Right-handed,Medium pace,5,7,Bowling all-rounder,TEAM_08
+PLR_0006,Ian Deshmukh,20,Bowler,Left-handed,Pace,2,9,Swing bowler,TEAM_12
+PLR_0007,Declan Novak,28,Bowler,Right-handed,Pace,2,11,Pace bowler,TEAM_12
+PLR_0008,Adam Natarajan,23,Batter,Left-handed,None,6,4,Middle-order batter,TEAM_12
+PLR_0009,Asher Watanabe,37,Batter,Right-handed,Spin,5,5,Middle-order batter,TEAM_06
+PLR_0010,Joseph Gallagher,21,Batter,Left-handed,Medium pace,4,3,Middle-order batter,TEAM_07
+PLR_0011,Sai Lindqvist,35,All-rounder,Left-handed,Medium pace,6,7,Defensive all-rounder,TEAM_03
+PLR_0012,Legend Fairfax,25,Bowler,Left-handed,Spin,4,11,Spin bowler,TEAM_03
+PLR_0013,Legend Vance,26,Bowler,Right-handed,Medium pace,1,9,Swing bowler,TEAM_04
+PLR_0014,Rowan Thorne,19,All-rounder,Left-handed,Medium pace,1,5,Batting all-rounder,TEAM_06
+PLR_0015,Muhammad Babic,20,All-rounder,Right-handed,Spin,3,8,Bowling all-rounder,TEAM_08
+PLR_0016,Carter Nakamura,29,All-rounder,Left-handed,Medium pace,8,6,Batting all-rounder,TEAM_06
+PLR_0017,Rishi Pritchard,37,Bowler,Left-handed,Pace,13,9,Swing bowler,TEAM_03
+PLR_0018,Joshua Horvat,21,Bowler,Left-handed,Pace,4,9,Swing bowler,TEAM_09
+PLR_0019,Nathan Traore,25,Batter,Left-handed,None,7,5,Middle-order batter,TEAM_09
+PLR_0020,Jacob Mendoza,23,Bowler,Right-handed,Pace,1,8,Pace bowler,TEAM_08
+PLR_0021,Arjun Beaumont,21,Batter,Right-handed,Medium pace,3,5,Middle-order batter,TEAM_10
+PLR_0022,Nathan Ndiaye,30,Bowler,Right-handed,Spin,3,9,Spin bowler,TEAM_12
+PLR_0023,Rowan Fernando,35,Batter,Right-handed,Spin,12,4,Middle-order batter,TEAM_04
+PLR_0024,Austin DeSilva,18,Batter,Right-handed,None,1,4,Middle-order batter,TEAM_07
+PLR_0025,Jonathan Holloway,37,All-rounder,Right-handed,Pace,11,7,Bowling all-rounder,TEAM_05
+PLR_0026,Myles Mahajan,19,Batter,Right-handed,None,1,5,Middle-order batter,TEAM_08
+PLR_0027,Hudson Nikolic,23,Batter,Left-handed,None,4,4,Anchor batter,TEAM_06
+PLR_0028,William Okafor,30,Batter,Right-handed,None,10,4,Middle-order batter,TEAM_01
+PLR_0029,Aiden Novak,19,Bowler,Right-handed,Medium pace,1,9,Swing bowler,TEAM_05
+PLR_0030,Mason Kulkarni,36,Bowler,Right-handed,Medium pace,4,11,Swing bowler,TEAM_12
+PLR_0031,Ezra Mercer,28,Batter,Right-handed,None,11,2,Anchor batter,TEAM_11
+PLR_0032,Bryson Ashford,18,All-rounder,Right-handed,Pace,1,7,Defensive all-rounder,TEAM_11
+PLR_0033,William Vance,30,Bowler,Right-handed,Spin,1,10,Spin bowler,TEAM_07
+PLR_0034,Jonathan Diallo,28,All-rounder,Right-handed,Spin,2,8,Defensive all-rounder,TEAM_01
+PLR_0035,Damian Pillai,36,Batter,Right-handed,None,13,5,Middle-order batter,TEAM_12
+PLR_0036,Jeremiah Guerrero,19,All-rounder,Right-handed,Medium pace,1,6,Batting all-rounder,TEAM_04
+PLR_0037,Christopher Petrovic,24,All-rounder,Right-handed,Medium pace,6,8,Bowling all-rounder,TEAM_11
+PLR_0038,Jason Ainsworth,31,Bowler,Right-handed,Medium pace,2,10,Swing bowler,TEAM_03
+PLR_0039,Landon Bandara,35,Batter,Right-handed,None,2,5,Middle-order batter,TEAM_04
+PLR_0040,Joshua Ortiz,24,Bowler,Left-handed,Spin,6,10,Spin bowler,TEAM_04
+PLR_0041,Gael Estrada,25,Bowler,Left-handed,Spin,3,9,Spin bowler,TEAM_02
+PLR_0042,Kayden Cromwell,24,Batter,Right-handed,Spin,6,3,Anchor batter,TEAM_09
+PLR_0043,Everett DeSilva,38,All-rounder,Right-handed,Spin,15,6,Batting all-rounder,TEAM_10
+PLR_0044,Greyson Boateng,24,All-rounder,Right-handed,Medium pace,4,8,Bowling all-rounder,TEAM_10
+PLR_0045,Jeremiah Subramanian,39,Bowler,Right-handed,Medium pace,6,10,Swing bowler,TEAM_06
+PLR_0046,Mason Callahan,39,All-rounder,Right-handed,Pace,12,8,Bowling all-rounder,TEAM_08
+PLR_0047,Dev Nikolic,35,Bowler,Right-handed,Pace,12,9,Swing bowler,TEAM_05
+PLR_0048,James Kamara,38,Batter,Left-handed,None,13,3,Anchor batter,TEAM_10
+PLR_0049,Caleb Kone,22,Batter,Left-handed,None,5,2,Aggressive opener,TEAM_10
+PLR_0050,Jaxson Yamada,37,All-rounder,Right-handed,Medium pace,20,7,Batting all-rounder,TEAM_02
+PLR_0051,Sebastian Takahashi,33,Bowler,Right-handed,Pace,16,11,Swing bowler,TEAM_12
+PLR_0052,Hudson Montague,37,Batter,Right-handed,None,6,4,Anchor batter,TEAM_11
+PLR_0053,Axel Bainbridge,22,Batter,Right-handed,None,2,4,Middle-order batter,TEAM_01
+PLR_0054,Roman Karunaratne,26,Batter,Right-handed,None,6,2,Aggressive opener,TEAM_05
+PLR_0055,Kingston Cisse,32,All-rounder,Right-handed,Spin,1,7,Bowling all-rounder,TEAM_06
+PLR_0056,Axel Takahashi,28,All-rounder,Right-handed,Spin,2,7,Defensive all-rounder,TEAM_12
+PLR_0057,Christopher Sorensen,23,Bowler,Right-handed,Spin,2,9,Spin bowler,TEAM_03
+PLR_0058,Emmett Ashford,20,Batter,Right-handed,None,2,4,Middle-order batter,TEAM_05
+PLR_0059,Wyatt Silva,19,All-rounder,Right-handed,Medium pace,1,8,Bowling all-rounder,TEAM_07
+PLR_0060,Emmett Venkatesh,20,All-rounder,Right-handed,Medium pace,3,8,Defensive all-rounder,TEAM_03
+PLR_0061,Leonardo Rios,33,Bowler,Right-handed,Pace,10,11,Pace bowler,TEAM_06
+PLR_0062,Henry Okafor,32,Bowler,Right-handed,Pace,11,11,Pace bowler,TEAM_01
+PLR_0063,Mason Caldwell,18,Wicketkeeper,Right-handed,None,1,5,Wicketkeeper-batter,TEAM_09
+PLR_0064,Andrew Venkatesh,25,Bowler,Right-handed,Spin,4,10,Spin bowler,TEAM_09
+PLR_0065,Bryson Okafor,21,Wicketkeeper,Left-handed,None,4,5,Wicketkeeper-batter,TEAM_06
+PLR_0066,Parker Navarro,19,Wicketkeeper,Right-handed,None,2,4,Wicketkeeper-batter,TEAM_11
+PLR_0067,Joseph Choudhury,28,Batter,Left-handed,None,9,3,Anchor batter,TEAM_01
+PLR_0068,Ian Vargas,19,Bowler,Right-handed,Pace,2,9,Pace bowler,TEAM_11
+PLR_0069,Nolan Alvarez,38,Bowler,Right-handed,Spin,1,11,Spin bowler,TEAM_07
+PLR_0070,August Karunaratne,33,All-rounder,Left-handed,Medium pace,15,8,Bowling all-rounder,TEAM_05
+PLR_0071,Jordan Malhotra,21,Batter,Right-handed,None,3,3,Middle-order batter,TEAM_02
+PLR_0072,Eli Ranganathan,37,Bowler,Left-handed,Spin,8,8,Spin bowler,TEAM_12
+PLR_0073,Brooks Petrovic,29,Bowler,Left-handed,Spin,9,9,Spin bowler,TEAM_05
+PLR_0074,Vihaan Bhattacharya,35,Batter,Right-handed,Spin,7,2,Anchor batter,TEAM_08
+PLR_0075,Carson Davenport,20,All-rounder,Left-handed,Pace,2,8,Bowling all-rounder,TEAM_03
+PLR_0076,Shaurya Petrovic,22,All-rounder,Right-handed,Medium pace,1,5,Batting all-rounder,TEAM_01
+PLR_0077,Cameron Takahashi,20,Batter,Left-handed,None,3,3,Anchor batter,TEAM_04
+PLR_0078,Matthew Blackwood,25,All-rounder,Right-handed,Pace,4,7,Defensive all-rounder,TEAM_04
+PLR_0079,Aditya Petrovic,19,All-rounder,Right-handed,Spin,2,8,Bowling all-rounder,TEAM_04
+PLR_0080,Joseph Watanabe,22,Bowler,Right-handed,Pace,5,10,Swing bowler,TEAM_11
+PLR_0081,Michael Deshmukh,26,All-rounder,Right-handed,Spin,5,5,Batting all-rounder,TEAM_03
+PLR_0082,Robert Okafor,22,All-rounder,Right-handed,Medium pace,3,7,Batting all-rounder,TEAM_09
+PLR_0083,Vihaan Vargas,28,Batter,Left-handed,None,10,3,Middle-order batter,TEAM_03
+PLR_0084,Owen Beaumont,25,Batter,Right-handed,None,4,2,Aggressive opener,TEAM_08
+PLR_0085,Muhammad Mahajan,32,Batter,Right-handed,None,1,4,Middle-order batter,TEAM_01
+PLR_0086,Aaron Caldwell,25,Batter,Left-handed,Spin,4,2,Anchor batter,TEAM_12
+PLR_0087,Thomas Ainsworth,37,Batter,Left-handed,Spin,1,5,Middle-order batter,TEAM_10
+PLR_0088,Isaac Traore,22,Bowler,Right-handed,Spin,1,8,Spin bowler,TEAM_10
+PLR_0089,Charles Sengupta,20,Bowler,Left-handed,Pace,2,9,Swing bowler,TEAM_08
+PLR_0090,Luka Davenport,24,Bowler,Right-handed,Pace,5,9,Pace bowler,TEAM_12
+PLR_0091,Walker Kulkarni,32,Bowler,Right-handed,Pace,4,8,Pace bowler,TEAM_08
+PLR_0092,Luca Thorne,34,Batter,Right-handed,Spin,16,3,Middle-order batter,TEAM_11
+PLR_0093,Greyson Ndiaye,33,Bowler,Left-handed,Spin,12,9,Spin bowler,TEAM_07
+PLR_0094,Rowan Llewellyn,30,Batter,Right-handed,None,3,6,Finisher,TEAM_11
+PLR_0095,Dominic Nakamura,34,Batter,Right-handed,None,14,3,Middle-order batter,TEAM_09
+PLR_0096,Matthew Bramwell,29,All-rounder,Right-handed,Pace,9,8,Bowling all-rounder,TEAM_11
+PLR_0097,Jameson Venkatesh,18,All-rounder,Right-handed,Spin,1,6,Batting all-rounder,TEAM_04
+PLR_0098,Grayson DeSilva,29,Bowler,Right-handed,Medium pace,2,9,Swing bowler,TEAM_12
+PLR_0099,Leonardo Krishnamurthy,37,Batter,Left-handed,None,17,5,Middle-order batter,TEAM_05
+PLR_0100,Julian Davenport,21,Bowler,Right-handed,Spin,3,9,Spin bowler,TEAM_07
+PLR_0101,Aarav Mendis,30,All-rounder,Right-handed,Medium pace,11,7,Bowling all-rounder,TEAM_12
+PLR_0102,Owen Deshmukh,24,Bowler,Right-handed,Pace,7,8,Swing bowler,TEAM_04
+PLR_0103,Andrew Castillo,29,Batter,Right-handed,None,3,4,Middle-order batter,TEAM_03
+PLR_0104,Bennett Petrovic,26,Batter,Right-handed,None,5,4,Middle-order batter,TEAM_10
+PLR_0105,Harrison Lindqvist,32,Bowler,Left-handed,Medium pace,11,10,Swing bowler,TEAM_12
+PLR_0106,Legend Lindqvist,37,Bowler,Right-handed,Medium pace,13,9,Swing bowler,TEAM_12
+PLR_0107,Ryan Blackwood,24,Bowler,Right-handed,Pace,1,9,Pace bowler,TEAM_12
+PLR_0108,Pranav Jayasuriya,29,Batter,Right-handed,None,10,3,Middle-order batter,TEAM_06
+PLR_0109,Oliver Kato,37,Batter,Left-handed,None,2,5,Middle-order batter,TEAM_08
+PLR_0110,Krishna Rao,22,Batter,Left-handed,None,3,3,Anchor batter,TEAM_05
+PLR_0111,Jacob Ortiz,39,Bowler,Right-handed,Pace,6,11,Pace bowler,TEAM_11
+PLR_0112,Kabir Krishnamurthy,36,Batter,Left-handed,None,19,3,Middle-order batter,TEAM_07
+PLR_0113,Kayden Kone,25,Batter,Left-handed,None,8,4,Middle-order batter,TEAM_07
+PLR_0114,Amir Ito,30,Bowler,Right-handed,Pace,7,11,Swing bowler,TEAM_12
+PLR_0115,Evan Montague,26,Batter,Right-handed,None,5,4,Middle-order batter,TEAM_12
+PLR_0116,Giovanni Mercer,32,Wicketkeeper,Right-handed,None,6,4,Wicketkeeper-batter,TEAM_01
+PLR_0117,Dylan Sorensen,27,Batter,Right-handed,None,4,4,Middle-order batter,TEAM_04
+PLR_0118,Everett Okafor,29,All-rounder,Right-handed,Medium pace,4,5,Batting all-rounder,TEAM_10
+PLR_0119,Connor Thorne,38,Bowler,Right-handed,Spin,9,9,Spin bowler,TEAM_11
+PLR_0120,Kabir Garrison,35,All-rounder,Left-handed,Pace,15,8,Bowling all-rounder,TEAM_04
+PLR_0121,Julian Yoshida,33,Batter,Left-handed,None,1,4,Middle-order batter,TEAM_09
+PLR_0122,Parker Vargas,22,All-rounder,Left-handed,Medium pace,1,6,Defensive all-rounder,TEAM_05
+PLR_0123,Krishna Mendoza,33,Bowler,Right-handed,Pace,8,10,Pace bowler,TEAM_08
+PLR_0124,Vihaan Davenport,33,All-rounder,Right-handed,Pace,15,7,Batting all-rounder,TEAM_04
+PLR_0125,Jaxson Whitaker,30,All-rounder,Left-handed,Medium pace,5,6,Batting all-rounder,TEAM_10
+PLR_0126,Evan Gallagher,21,Batter,Right-handed,None,4,5,Middle-order batter,TEAM_08
+PLR_0127,Sai Kensington,18,All-rounder,Right-handed,Medium pace,1,7,Defensive all-rounder,TEAM_12
+PLR_0128,Weston Subramanian,21,Batter,Right-handed,None,1,6,Finisher,TEAM_11
+PLR_0129,Axel Natarajan,21,Batter,Right-handed,None,4,4,Middle-order batter,TEAM_04
+PLR_0130,Kabir Estrada,25,Bowler,Right-handed,Spin,2,10,Spin bowler,TEAM_09
+PLR_0131,Wesley Dissanayake,28,Batter,Left-handed,Medium pace,8,5,Middle-order batter,TEAM_08
+PLR_0132,Owen Donovan,23,Bowler,Right-handed,Spin,6,10,Spin bowler,TEAM_07
+PLR_0133,Hudson Kato,20,All-rounder,Left-handed,Medium pace,2,7,Bowling all-rounder,TEAM_05
+PLR_0134,Muhammad Jayasuriya,37,Batter,Right-handed,None,15,3,Middle-order batter,TEAM_07
+PLR_0135,Rowan Sengupta,27,All-rounder,Right-handed,Spin,5,5,Batting all-rounder,TEAM_07
+PLR_0136,Emmett Kobayashi,19,Batter,Right-handed,None,2,5,Middle-order batter,TEAM_03
+PLR_0137,Declan Wickramasinghe,18,Bowler,Left-handed,Medium pace,1,9,Swing bowler,TEAM_03
+PLR_0138,Charles Rao,21,Batter,Left-handed,Spin,4,4,Middle-order batter,TEAM_09
+PLR_0139,Ryder Joshi,35,All-rounder,Right-handed,Pace,5,6,Defensive all-rounder,TEAM_10
+PLR_0140,James Pillai,29,Batter,Right-handed,None,2,3,Anchor batter,TEAM_12
+PLR_0141,Bryson Kowalski,30,Batter,Right-handed,None,2,4,Middle-order batter,TEAM_04
+PLR_0142,Rowan Ashford,28,Batter,Right-handed,Medium pace,5,5,Middle-order batter,TEAM_11
+PLR_0143,Gabriel Kamara,36,All-rounder,Right-handed,Medium pace,4,7,Batting all-rounder,TEAM_10
+PLR_0144,Colton Donovan,18,Batter,Right-handed,None,1,5,Middle-order batter,TEAM_04
+PLR_0145,Beau Bramwell,21,Bowler,Right-handed,Pace,4,10,Pace bowler,TEAM_11
+PLR_0146,Ryder Novak,37,Wicketkeeper,Left-handed,None,20,4,Wicketkeeper-batter,TEAM_08
+PLR_0147,Silas Lindqvist,29,Bowler,Right-handed,Pace,2,11,Swing bowler,TEAM_07
+PLR_0148,Asher Silva,26,Batter,Right-handed,None,4,2,Anchor batter,TEAM_12
+PLR_0149,Santiago Toure,21,All-rounder,Right-handed,Medium pace,3,8,Defensive all-rounder,TEAM_04
+PLR_0150,Jameson Yoshida,25,Wicketkeeper,Right-handed,None,2,6,Wicketkeeper-batter,TEAM_08
+PLR_0151,Diego Harrington,38,Bowler,Right-handed,Spin,6,10,Spin bowler,TEAM_01
+PLR_0152,Jonathan Ranganathan,28,Batter,Left-handed,Medium pace,8,4,Middle-order batter,TEAM_03
+PLR_0153,Benjamin Pendleton,25,All-rounder,Right-handed,Medium pace,3,7,Bowling all-rounder,TEAM_02
+PLR_0154,Eli Dissanayake,29,Wicketkeeper,Right-handed,None,11,1,Wicketkeeper-batter,TEAM_08
+PLR_0155,Kai Kensington,32,Bowler,Right-handed,Pace,13,10,Swing bowler,TEAM_10
+PLR_0156,Shaurya Cisse,18,Batter,Left-handed,None,1,3,Anchor batter,TEAM_06
+PLR_0157,Hunter Beaumont,19,Wicketkeeper,Right-handed,None,1,4,Wicketkeeper-batter,TEAM_10
+PLR_0158,Colton Kensington,39,Bowler,Right-handed,Medium pace,1,8,Swing bowler,TEAM_02
+PLR_0159,Elijah Kensington,27,Bowler,Right-handed,Spin,1,11,Spin bowler,TEAM_12
+PLR_0160,Daniel Ashford,36,Batter,Left-handed,Spin,13,2,Anchor batter,TEAM_05
+PLR_0161,Leonardo Toure,22,Batter,Right-handed,None,5,4,Middle-order batter,TEAM_07
+PLR_0162,Henry Sengupta,32,Batter,Left-handed,Spin,5,4,Middle-order batter,TEAM_04
+PLR_0163,Nicholas Garrison,18,All-rounder,Right-handed,Spin,1,6,Batting all-rounder,TEAM_05
+PLR_0164,August Novak,39,All-rounder,Right-handed,Medium pace,18,7,Defensive all-rounder,TEAM_08
+PLR_0165,Chase Babic,32,All-rounder,Left-handed,Spin,10,7,Batting all-rounder,TEAM_03
+PLR_0166,Krishna Bhattacharya,37,Batter,Left-handed,None,20,6,Finisher,TEAM_03
+PLR_0167,Cooper Toure,35,All-rounder,Left-handed,Medium pace,18,7,Bowling all-rounder,TEAM_04
+PLR_0168,Angel Whitaker,23,Bowler,Right-handed,Pace,3,11,Pace bowler,TEAM_06
+PLR_0169,Isaiah Ashford,38,Bowler,Left-handed,Pace,16,8,Pace bowler,TEAM_11
+PLR_0170,Vihaan Joshi,37,Batter,Right-handed,Medium pace,17,4,Middle-order batter,TEAM_03
+PLR_0171,Liam Blackwood,37,Batter,Right-handed,None,9,2,Aggressive opener,TEAM_11
+PLR_0172,Advik Donovan,36,All-rounder,Right-handed,Medium pace,3,8,Bowling all-rounder,TEAM_08
+PLR_0173,Nathan Rao,38,Bowler,Right-handed,Pace,17,11,Swing bowler,TEAM_02
+PLR_0174,Lucas Fairfax,34,Batter,Right-handed,None,1,5,Finisher,TEAM_12
+PLR_0175,Christian Toure,21,Bowler,Right-handed,Spin,4,9,Spin bowler,TEAM_04
+PLR_0176,James Ranganathan,26,Bowler,Left-handed,Spin,5,8,Spin bowler,TEAM_02
+PLR_0177,Adam Mercer,33,Bowler,Right-handed,Pace,1,9,Pace bowler,TEAM_04
+PLR_0178,Ethan Nakamura,27,Bowler,Left-handed,Pace,2,10,Pace bowler,TEAM_07
+PLR_0179,Matthew Kowalski,38,All-rounder,Right-handed,Medium pace,5,6,Batting all-rounder,TEAM_03
+PLR_0180,Jasper Kowalski,19,Bowler,Right-handed,Spin,1,10,Spin bowler,TEAM_07
+PLR_0181,Angel Reddy,31,Bowler,Right-handed,Pace,14,8,Pace bowler,TEAM_11
+PLR_0182,Ananya Castillo,20,Bowler,Right-handed,Medium pace,1,10,Swing bowler,TEAM_12
+PLR_0183,Kingston Bhattacharya,21,Bowler,Right-handed,Medium pace,2,10,Swing bowler,TEAM_05
+PLR_0184,Lincoln Wickramasinghe,19,Wicketkeeper,Left-handed,None,2,5,Wicketkeeper-batter,TEAM_06
+PLR_0185,Rohan Mahajan,24,Bowler,Right-handed,Pace,5,8,Pace bowler,TEAM_08
+PLR_0186,Rishi Toure,38,All-rounder,Right-handed,Spin,9,8,Defensive all-rounder,TEAM_11
+PLR_0187,Joseph Jayasuriya,39,Batter,Right-handed,Spin,2,5,Middle-order batter,TEAM_11
+PLR_0188,Muhammad Malhotra,24,All-rounder,Right-handed,Spin,6,7,Bowling all-rounder,TEAM_01
+PLR_0189,Grayson Salazar,19,All-rounder,Right-handed,Spin,1,7,Bowling all-rounder,TEAM_08
+PLR_0190,Axel DeSilva,26,Bowler,Right-handed,Spin,6,8,Spin bowler,TEAM_07
+PLR_0191,Xavier Perera,37,All-rounder,Right-handed,Medium pace,7,6,Batting all-rounder,TEAM_09
+PLR_0192,Ishaan Rao,22,All-rounder,Right-handed,Medium pace,3,8,Bowling all-rounder,TEAM_03
+PLR_0193,Sawyer DeSilva,38,Batter,Right-handed,Spin,11,4,Middle-order batter,TEAM_05
+PLR_0194,Jaxson Iyer,34,All-rounder,Right-handed,Pace,14,7,Defensive all-rounder,TEAM_09
+PLR_0195,Nicholas Ainsworth,26,Batter,Right-handed,None,5,4,Middle-order batter,TEAM_08
+PLR_0196,Damian Alvarez,37,Wicketkeeper,Right-handed,None,18,6,Wicketkeeper-batter,TEAM_12
+PLR_0197,Amir Bramwell,33,All-rounder,Left-handed,Medium pace,6,7,Defensive all-rounder,TEAM_11
+PLR_0198,Atharva Kato,23,Batter,Right-handed,None,6,3,Anchor batter,TEAM_10
+PLR_0199,Alexander Silva,31,Bowler,Right-handed,Spin,3,11,Spin bowler,TEAM_02
+PLR_0200,Noah Ainsworth,24,All-rounder,Right-handed,Medium pace,3,6,Defensive all-rounder,TEAM_09
+PLR_0201,Diego Fairfax,36,Bowler,Right-handed,Pace,7,10,Pace bowler,TEAM_05
+PLR_0202,Aaron Fernando,18,Batter,Left-handed,None,1,4,Anchor batter,TEAM_08
+PLR_0203,Legend Venkatesh,25,Batter,Right-handed,None,8,4,Anchor batter,TEAM_04
+PLR_0204,Silas Garrison,38,All-rounder,Right-handed,Spin,14,8,Bowling all-rounder,TEAM_11
+PLR_0205,Alexander Guerrero,25,Bowler,Right-handed,Pace,3,10,Pace bowler,TEAM_09
+PLR_0206,Levi Vance,29,Bowler,Right-handed,Pace,7,10,Swing bowler,TEAM_02
+PLR_0207,Landon Yamada,38,All-rounder,Left-handed,Pace,1,5,Batting all-rounder,TEAM_12
+PLR_0208,Jameson Mahajan,30,All-rounder,Right-handed,Spin,8,5,Batting all-rounder,TEAM_10
+PLR_0209,Luka Ortiz,19,Bowler,Left-handed,Spin,2,8,Spin bowler,TEAM_06
+PLR_0210,Harrison Beaumont,26,Batter,Left-handed,None,5,6,Finisher,TEAM_07
+PLR_0211,Hunter Vance,21,Batter,Left-handed,Medium pace,4,4,Anchor batter,TEAM_12
+PLR_0212,Diego Mercer,36,All-rounder,Right-handed,Medium pace,1,7,Bowling all-rounder,TEAM_07
+PLR_0213,Zoya Kamara,32,Bowler,Left-handed,Pace,10,9,Pace bowler,TEAM_12
+PLR_0214,Samuel Boateng,25,Bowler,Right-handed,Spin,5,10,Spin bowler,TEAM_04
+PLR_0215,Jacob Vance,29,Batter,Right-handed,None,5,1,Aggressive opener,TEAM_04
+PLR_0216,Carter Harrington,30,Bowler,Right-handed,Pace,11,10,Pace bowler,TEAM_03
+PLR_0217,Adam Beaumont,19,Batter,Right-handed,None,2,2,Aggressive opener,TEAM_09
+PLR_0218,Milo Mercer,26,All-rounder,Right-handed,Pace,3,5,Batting all-rounder,TEAM_01
+PLR_0219,Christian Ortiz,28,All-rounder,Left-handed,Medium pace,10,8,Defensive all-rounder,TEAM_07
+PLR_0220,Luca Beaumont,29,Bowler,Right-handed,Spin,1,11,Spin bowler,TEAM_04
+PLR_0221,Thomas Joshi,24,All-rounder,Right-handed,Spin,2,8,Bowling all-rounder,TEAM_11
+PLR_0222,Grayson Sengupta,32,Wicketkeeper,Right-handed,None,5,6,Wicketkeeper-batter,TEAM_11
+PLR_0223,Connor Diallo,21,Bowler,Right-handed,Medium pace,2,9,Swing bowler,TEAM_08
+PLR_0224,Aaron Bramwell,36,All-rounder,Right-handed,Medium pace,6,8,Bowling all-rounder,TEAM_06
+PLR_0225,Daniel Yoshida,21,All-rounder,Left-handed,Spin,2,8,Bowling all-rounder,TEAM_09
+PLR_0226,Sai Thorne,37,Bowler,Right-handed,Medium pace,3,10,Swing bowler,TEAM_12
+PLR_0227,Easton Sasaki,29,Batter,Left-handed,None,4,5,Middle-order batter,TEAM_03
+PLR_0228,Dylan Babic,28,Batter,Left-handed,None,5,4,Middle-order batter,TEAM_08
+PLR_0229,Gael Yoshida,18,Batter,Left-handed,None,1,6,Finisher,TEAM_06
+PLR_0230,Lucas Whitaker,33,Bowler,Right-handed,Medium pace,2,9,Swing bowler,TEAM_12
+PLR_0231,Santiago Malhotra,31,Batter,Right-handed,None,14,1,Aggressive opener,TEAM_08
+PLR_0232,Arjun Pritchard,24,Batter,Right-handed,None,7,5,Finisher,TEAM_01
+PLR_0233,Hudson Krishnamurthy,38,All-rounder,Right-handed,Spin,17,7,Batting all-rounder,TEAM_06
+PLR_0234,Asher Fernando,31,Batter,Right-handed,None,6,4,Middle-order batter,TEAM_05
+PLR_0235,David Navarro,18,Bowler,Left-handed,Pace,1,11,Swing bowler,TEAM_12
+PLR_0236,Beau DeSilva,25,Batter,Right-handed,None,5,2,Anchor batter,TEAM_07
+PLR_0237,Emmett Ortiz,39,Bowler,Left-handed,Pace,1,10,Pace bowler,TEAM_11
+PLR_0238,Elias Callahan,35,Bowler,Right-handed,Pace,8,11,Pace bowler,TEAM_07
+PLR_0239,Everett Llewellyn,20,Bowler,Right-handed,Pace,3,9,Swing bowler,TEAM_02
+PLR_0240,Luka Fairfax,18,Batter,Left-handed,None,1,5,Middle-order batter,TEAM_02
+PLR_0241,Milo Takahashi,26,Batter,Right-handed,Spin,7,5,Finisher,TEAM_02
+PLR_0242,David Nakamura,23,Bowler,Right-handed,Spin,2,11,Spin bowler,TEAM_02
+PLR_0243,Maverick Salazar,20,All-rounder,Right-handed,Medium pace,2,8,Bowling all-rounder,TEAM_03
+PLR_0244,Parker Silva,32,Batter,Right-handed,None,4,5,Middle-order batter,TEAM_04
+PLR_0245,Mateo Pendleton,35,All-rounder,Right-handed,Spin,5,8,Bowling all-rounder,TEAM_07
+PLR_0246,Everett Castillo,24,Bowler,Right-handed,Spin,1,11,Spin bowler,TEAM_11
+PLR_0247,Asher Montague,33,Batter,Right-handed,Medium pace,11,6,Finisher,TEAM_02
+PLR_0248,Ryder Mensah,31,All-rounder,Right-handed,Spin,10,7,Batting all-rounder,TEAM_02
+PLR_0249,Sai Mahajan,35,Batter,Right-handed,Spin,3,4,Middle-order batter,TEAM_01
+PLR_0250,Jameson Kato,31,All-rounder,Right-handed,Pace,7,7,Bowling all-rounder,TEAM_02
+PLR_0251,Jonathan Fernando,23,Batter,Right-handed,None,2,3,Anchor batter,TEAM_03
+PLR_0252,Aiden Toure,32,All-rounder,Right-handed,Spin,3,7,Batting all-rounder,TEAM_04
+PLR_0253,Caleb Bainbridge,24,All-rounder,Left-handed,Medium pace,3,7,Defensive all-rounder,TEAM_07
+PLR_0254,Nicholas Estrada,25,All-rounder,Right-handed,Spin,5,8,Defensive all-rounder,TEAM_09
+PLR_0255,Jordan Ashford,30,Batter,Left-handed,Spin,11,4,Middle-order batter,TEAM_11
+PLR_0256,Asher Yamada,32,Bowler,Left-handed,Pace,2,9,Swing bowler,TEAM_04
+PLR_0257,Samuel Pritchard,25,Batter,Left-handed,None,4,5,Finisher,TEAM_03
+PLR_0258,Giovanni Bramwell,29,All-rounder,Left-handed,Pace,11,6,Defensive all-rounder,TEAM_07
+PLR_0259,Evan Sinclair,34,All-rounder,Left-handed,Medium pace,6,6,Defensive all-rounder,TEAM_03
+PLR_0260,Aaron Karunaratne,18,Wicketkeeper,Right-handed,None,1,5,Wicketkeeper-batter,TEAM_08
+PLR_0261,Jordan Davenport,33,Bowler,Left-handed,Spin,14,9,Spin bowler,TEAM_03
+PLR_0262,Atharva Horvat,23,Bowler,Left-handed,Medium pace,2,9,Swing bowler,TEAM_10
+PLR_0263,Rohan Davenport,29,Bowler,Right-handed,Pace,8,10,Pace bowler,TEAM_03
+PLR_0264,Christian Diallo,37,Batter,Right-handed,None,17,1,Aggressive opener,TEAM_12
+PLR_0265,Hunter Nikolic,34,Batter,Left-handed,Spin,12,4,Middle-order batter,TEAM_07
+PLR_0266,Greyson Thorne,37,All-rounder,Right-handed,Medium pace,16,7,Batting all-rounder,TEAM_06
+PLR_0267,Liam Kensington,29,Bowler,Left-handed,Pace,6,9,Pace bowler,TEAM_04
+PLR_0268,Dylan Callahan,35,Batter,Right-handed,None,16,4,Middle-order batter,TEAM_05
+PLR_0269,Sebastian Wickramasinghe,26,Batter,Right-handed,None,1,3,Anchor batter,TEAM_11
+PLR_0270,Angel Cisse,27,Wicketkeeper,Right-handed,None,9,1,Wicketkeeper-batter,TEAM_10
+PLR_0271,Parker Caldwell,31,Bowler,Right-handed,Spin,8,8,Spin bowler,TEAM_07
+PLR_0272,Milo Estrada,30,Batter,Right-handed,None,2,4,Anchor batter,TEAM_10
+PLR_0273,Leo Whitaker,19,Batter,Right-handed,None,1,4,Middle-order batter,TEAM_04
+PLR_0274,Andrew Chatterjee,28,Bowler,Right-handed,Spin,5,9,Spin bowler,TEAM_05
+PLR_0275,Jackson Natarajan,26,Batter,Left-handed,None,4,2,Anchor batter,TEAM_06
+PLR_0276,Ian Perera,29,Wicketkeeper,Left-handed,None,1,6,Wicketkeeper-batter,TEAM_07
+PLR_0277,Pranav Bandara,19,Bowler,Left-handed,Medium pace,1,10,Swing bowler,TEAM_01
+PLR_0278,Noah Bandara,26,Bowler,Left-handed,Medium pace,7,10,Swing bowler,TEAM_10
+PLR_0279,Amir Sengupta,34,Bowler,Left-handed,Pace,11,11,Swing bowler,TEAM_09
+PLR_0280,Alexander DeSilva,36,Bowler,Right-handed,Pace,15,8,Pace bowler,TEAM_11
+PLR_0281,Beau Krishnamurthy,37,Batter,Left-handed,Spin,9,3,Anchor batter,TEAM_10
+PLR_0282,Silas Kowalski,22,All-rounder,Right-handed,Pace,4,8,Defensive all-rounder,TEAM_05
+PLR_0283,Legend Montague,19,Bowler,Right-handed,Spin,2,11,Spin bowler,TEAM_03
+PLR_0284,Reyansh Ortiz,37,Batter,Right-handed,Spin,20,3,Anchor batter,TEAM_11
+PLR_0285,Milo Wickramasinghe,19,Bowler,Right-handed,Spin,2,9,Spin bowler,TEAM_03
+PLR_0286,Emmett Bhattacharya,36,Bowler,Left-handed,Spin,3,10,Spin bowler,TEAM_02
+PLR_0287,Mason Sorensen,22,Wicketkeeper,Left-handed,None,2,6,Wicketkeeper-batter,TEAM_05
+PLR_0288,Pranav Kamara,29,Bowler,Right-handed,Spin,1,10,Spin bowler,TEAM_01
+PLR_0289,Ryan Donovan,19,Batter,Left-handed,None,1,4,Middle-order batter,TEAM_06
+PLR_0290,Isaiah Venkatesh,38,Bowler,Left-handed,Spin,4,10,Spin bowler,TEAM_02
+PLR_0291,Joseph Kamara,22,Batter,Right-handed,Spin,1,3,Middle-order batter,TEAM_11
+PLR_0292,Gabriel Kavanagh,28,Batter,Right-handed,None,10,5,Middle-order batter,TEAM_11
+PLR_0293,Jordan Petrovic,39,Bowler,Right-handed,Pace,19,10,Pace bowler,TEAM_12
+PLR_0294,Nicholas Nikolic,21,Bowler,Right-handed,Pace,4,9,Pace bowler,TEAM_09
+PLR_0295,Luka Bandara,30,Batter,Right-handed,Medium pace,3,5,Middle-order batter,TEAM_09
+PLR_0296,Jayden Kavanagh,23,Bowler,Right-handed,Medium pace,6,11,Swing bowler,TEAM_03
+PLR_0297,Jaxon Salazar,31,Batter,Right-handed,Medium pace,4,1,Aggressive opener,TEAM_10
+PLR_0298,John Vance,27,Bowler,Right-handed,Pace,4,11,Swing bowler,TEAM_12
+PLR_0299,Isaac Yamamoto,18,Bowler,Left-handed,Pace,1,10,Swing bowler,TEAM_04
+PLR_0300,Connor Sorensen,35,Batter,Right-handed,Spin,15,4,Middle-order batter,TEAM_03
